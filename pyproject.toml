@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sitescribe"
+version = "0.1.0"
+description = "Tool-augmented LLM reasoning engine for construction-site safety compliance"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1",
+    "transformers>=4.41",
+    "pillow>=10.0",
+    "numpy>=1.24",
+    "opencv-python>=4.8",
+    "google-genai>=0.3",
+    "ollama>=0.3",
+    "datasets>=2.19",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

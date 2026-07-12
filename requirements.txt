@@ -1,0 +1,13 @@
+# Core perception (Layer 1)
+torch>=2.1
+transformers>=4.41
+pillow>=10.0
+numpy>=1.24
+opencv-python>=4.8
+
+# Reasoning (Layer 3)
+google-genai>=0.3        # Gemini 2.5 Flash cloud backend
+ollama>=0.3              # local LLaVA backend (requires a running Ollama server)
+
+# Benchmark (CPPE-5)
+datasets>=2.19           # HuggingFace dataset loader
